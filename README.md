@@ -45,6 +45,8 @@ You need a Jira Service Management and Confluence site with Rovo, and a Jira adm
    It creates the service project `ABB` (fields "Store" and "Equipment", a workflow and a request type), the Confluence space `ABB` with both pages, and the tickets.
    Use `--project` or `--space` to pick other keys, and `--only jira,confluence,tickets` to run some steps.
    Running it again adds only what is missing and refreshes the two pages from the files here.
+   Crew Compass finds the two pages by their labels, `crew-compass-policy` and `crew-compass-locations`, which the script adds.
+   To use your own pages instead, put the same labels on them.
 
 4. In Rovo chat, pick **Crew Compass** and ask "Is the Crew Compass setup correct?", then "Plan today's visits".
 
